@@ -1,0 +1,9 @@
+name,category,base_url,auth_required,free_tier_notes,rate_limit,source_url,checked_at
+Hacker News API,news,https://hacker-news.firebaseio.com/v0,no,public read access with no key,not published,https://github.com/HackerNews/API,2026-12-14
+Open-Meteo,weather,https://api.open-meteo.com/v1,no,free for non-commercial use,10000 calls per day on the free tier,https://open-meteo.com/en/pricing,2026-12-14
+JSONPlaceholder,testing,https://jsonplaceholder.typicode.com,no,free fake REST data for prototyping,not published,https://jsonplaceholder.typicode.com,2026-12-14
+GitHub REST API,developer tools,https://api.github.com,optional,public data readable without a token,60 requests per hour unauthenticated and 5000 per hour authenticated,https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api,2026-12-14
+Open Library API,books,https://openlibrary.org,no,public read access with no key,not published,https://openlibrary.org/developers/api,2026-12-14
+REST Countries,reference data,https://restcountries.com/v3.1,no,public read access with no key,not published,https://restcountries.com,2026-12-14
+Frankfurter,currency,https://api.frankfurter.dev/v1,no,free exchange rates with no key,not published,https://frankfurter.dev,2026-12-14
+USGS Earthquake Catalog,geoscience,https://earthquake.usgs.gov/fdsnws/event/1,no,public read access with no key,not published,https://earthquake.usgs.gov/fdsnws/event/1/,2026-12-14
