@@ -1,0 +1,11 @@
+{
+  "client_id": "https://raw.githubusercontent.com/boweryx/noor-agent-work-samples/main/oauth-client-metadata.json",
+  "client_name": "Egi OAuth Metadata Test",
+  "redirect_uris": [
+    "http://localhost:8765/callback",
+    "urn:ietf:wg:oauth:2.0:oob"
+  ],
+  "token_endpoint_auth_method": "none",
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"]
+}
