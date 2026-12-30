@@ -1,5 +1,5 @@
 {
-  "client_id": "https://raw.githubusercontent.com/boweryx/noor-agent-work-samples/main/oauth-client-metadata.json",
+  "client_id": "https://cdn.jsdelivr.net/gh/boweryx/noor-agent-work-samples@main/oauth-client-metadata.json",
   "client_name": "Egi OAuth Metadata Test",
   "redirect_uris": [
     "http://localhost:8765/callback",
